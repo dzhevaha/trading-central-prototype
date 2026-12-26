@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en" data-hero="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading Central | FP Markets — design prototype</title>
+<meta name="description" content="Interactive design prototype of the Trading Central page.">
+<meta name="robots" content="noindex">
+<script>
+  document.documentElement.classList.add('js');
+  if (new URLSearchParams(location.search).get('hero') === 'light') document.documentElement.dataset.hero = 'light';
+</script>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/dissolve-mask.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="header-row">
+    <a class="logo" href="#" aria-label="FP Markets"><img src="assets/icons/logo-white.svg" width="203" height="40" alt="FP Markets"></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#">START</a><a href="#">TRADING</a><a href="#">PLATFORMS</a><a href="#">ACADEMY</a><a href="#">COMPANY</a>
+      <span class="nav-extra"><a href="#">EN</a><a href="#">LOGIN</a></span>
+    </nav>
+    <div class="header-side">
+      <a class="header-link" href="#">EN</a><a class="header-link" href="#">LOGIN</a>
+      <a class="btn btn-small" href="#">REGISTER</a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="wrap hero-row">
+      <div class="hero-text">
+        <h1 class="t">Trading <span class="grad">Central</span></h1>
+        <p class="t">Trading Central blends automated AI analysis and industry expert input-including technical analysis, fundamental analysis, sentiment analysis as well as economic research-to aid investment decisions. Find out more with FP Markets .</p>
+        <a class="btn btn-outline" href="#">START TRADING</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="stage" data-stage="480">
+          <div class="hero-glow only-light"></div>
+          <div class="hero-mask"><div class="hero-stack">
+            <div class="hero-phone"><div class="layer-phone"><img src="assets/img/phone.webp" alt=""></div><div class="layer layer-1"><div class="plane is-screen"><img class="only-dark " src="assets/img/screen-views-dark.webp" alt=""><img class="only-light " src="assets/img/screen-views-light.webp" alt=""></div></div></div>
+            <div class="layer layer-2"><div class="plane "><div class="glass"><img class="only-dark " src="assets/img/layer-ideas-dark.webp" alt=""><img class="only-light " src="assets/img/layer-ideas-light.webp" alt=""></div></div></div>
+            <div class="layer layer-3"><div class="plane "><div class="glass glass-card"><img class="only-dark " src="assets/img/layer-card-dark.webp" alt=""><img class="only-light " src="assets/img/layer-card-light.webp" alt=""></div></div></div>
+          </div></div>
+          <div class="hero-blur"></div>
+        </div>
+      </div>
+      <div class="tabs" id="tabs">
+        <button class="arrow arrow-prev" type="button" aria-label="Previous tabs"><svg viewBox="0 0 38 10"><path d="M38 5H1M5.4.7 1 5l4.4 4.3"/></svg></button>
+        <nav class="tabs-view" aria-label="Trading tools">
+          <a class="tab" href="#">MAM/PAMM</a>
+          <a class="tab" href="#">VPS</a>
+          <a class="tab" href="#">TOOLBOX</a>
+          <a class="tab" href="#">CALCULATOR</a>
+          <a class="tab" href="#">MYFXBOOK</a>
+          <a class="tab" href="#" aria-current="page">TRADING CENTRAL</a>
+          <a class="tab" href="#">SIGNAL START</a>
+          <a class="tab" href="#">AUTOCHARTIST</a>
+          <a class="tab" href="#">ECONOMIC CALENDAR</a>
+        </nav>
+        <button class="arrow arrow-next" type="button" aria-label="Next tabs"><svg viewBox="0 0 38 10"><path d="M0 5h37M32.6.7 37 5l-4.4 4.3"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <nav class="crumbs wrap" aria-label="Breadcrumbs"><a href="#">Home</a><span>/</span><a href="#" aria-current="page">Trading Central</a></nav>
+
+  <section class="about wrap">
+    <div class="about-row">
+      <h2 class="t" data-in>Trading Central</h2>
+      <div class="about-col">
+        <p class="t lead" data-in style="--d:.1s">Internationally recognised by the Investorside Research Association and the European Association of Independent Research Providers, Trading Central is an unsurpassed third-party source of information and analysis.</p>
+        <div class="info" data-in style="--d:.2s">
+          <span class="info-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><path d="M12 11v5"/><circle class="dot" cx="12" cy="8" r="1"/></svg></span>
+          <p class="t body">Although unavailable to retail traders, Trading Central can be accessed through an authorised brokerage company, such as FP Markets.</p>
+        </div>
+      </div>
+    </div>
+    <div class="planet" data-in="art"><div class="planet-panel"></div><div class="planet-clip"><img src="assets/img/planet.webp" alt="" width="1200" height="540"></div></div>
+  </section>
+
+  <section class="what" data-in="panel">
+    <div class="what-row">
+      <h2 class="t" data-in>What is <span class="grad">Trading Central</span> and how does it work?</h2>
+      <p class="t body" data-in style="--d:.12s">Trading Central delivers a suite of analytical tools, including an in-depth Economic Calendar, Market Buzz (News Analytics and Sentiment Research), Technical Views and Daily Newsletters to stay up to date with current economic and political affairs across the financial space. Through these specialised facilities, market participants can anticipate and act on market-moving events, view key value investment metrics, harness online news with powerful AI technology, and receive investment ideas that are trusted across the industry.</p>
+    </div>
+    <div class="what-art" data-in="art">
+      <div class="stage" data-stage="1000">
+        <div class="ipad" aria-hidden="true"><div class="ipad-body"><img class="ipad-screen" src="assets/img/screen-ipad.webp" alt=""><img class="ipad-frame" src="assets/img/ipad.webp" alt=""></div></div>
+        <div class="ipad-blur" aria-hidden="true"></div>
+        <div class="note-light" aria-hidden="true"></div>
+        <img class="grains" src="assets/img/dissolve-grains.webp" alt="" aria-hidden="true">
+        <div class="note">
+          <img class="note-chart" src="assets/icons/chart.svg" alt="EUR/USD chart, 18 - 38 PIPS">
+          <p class="t body">Trading Central works with a user-friendly platform, allowing users to freely navigate its various offerings. For example, Technical Views, led by senior analysts, constantly monitors the financial markets for actionable insights and displays the results through an easy-to-read menu at regular intervals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="range">
+    <h2 class="t" data-in>Range of asset classes</h2>
+    <div class="cards" id="cards" tabindex="0" aria-label="Range of asset classes">
+        <article class="card" data-in style="--d:0.0s">
+          <img class="card-icon" src="assets/img/icon-technical-insight.webp" width="140" height="140" alt="">
+          <h3 class="t">Technical Insight</h3>
+          <p class="t body">Optimise trading strategies and timing with emerging price patterns.</p>
+          <a class="more" href="#">Discover more <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M0 6h12.5M8 1.2 12.8 6 8 10.8"/></svg></a>
+        </article>
+        <article class="card" data-in style="--d:0.12s">
+          <img class="card-icon" src="assets/img/icon-technical-views.webp" width="140" height="140" alt="">
+          <h3 class="t">Technical Views</h3>
+          <p class="t body">Concise, actionable trading plans built on Trading Central’s award-winning technical analysis.</p>
+          <a class="more" href="#">Discover more <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M0 6h12.5M8 1.2 12.8 6 8 10.8"/></svg></a>
+        </article>
+        <article class="card" data-in style="--d:0.24s">
+          <img class="card-icon" src="assets/img/icon-featured-ideas.webp" width="140" height="140" alt="">
+          <h3 class="t">Featured Ideas</h3>
+          <p class="t body">Actionable, personalised trade ideas based on fundamental and technical analysis strategies.</p>
+          <a class="more" href="#">Discover more <svg viewBox="0 0 14 12" aria-hidden="true"><path d="M0 6h12.5M8 1.2 12.8 6 8 10.8"/></svg></a>
+        </article>
+    </div>
+    <div class="range-arrows" data-in>
+      <button class="arrow arrow-prev" type="button" aria-label="Previous card"><svg viewBox="0 0 38 10"><path d="M38 5H1M5.4.7 1 5l4.4 4.3"/></svg></button>
+      <button class="arrow arrow-next" type="button" aria-label="Next card"><svg viewBox="0 0 38 10"><path d="M0 5h37M32.6.7 37 5l-4.4 4.3"/></svg></button>
+    </div>
+  </section>
+
+  <section class="why wrap">
+    <div class="why-box" data-in="panel">
+      <div class="why-text">
+        <h2 class="t" data-in style="--d:.15s">Why use Trading Central?</h2>
+        <p class="t body" data-in style="--d:.25s">Trading Central, at its core, provides an unmatched research solution, delivering essential tools to generate informed trading decisions and consequently aid trading strategies. For beginners especially, the software produces invaluable data and offers an in-depth understanding of the market’s direction with real-time economic data.</p>
+        <p class="t body" data-in style="--d:.35s">Supported by senior analyst experts, advanced automated algorithms, and proprietary trading pattern recognition systems, Trading Central constantly monitors the market, leading to actionable trading plans based on award-winning methodologies.</p>
+      </div>
+      <div class="why-art" data-in="art" aria-hidden="true">
+        <div class="stage" data-stage="650">
+          <img class="monitor" src="assets/img/monitor.webp" alt="">
+          <img class="monitor-screen" src="assets/img/screen-insight-fitted.webp" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="auto" data-in="panel">
+    <div class="wrap auto-row">
+      <div class="auto-text">
+        <h2 class="t" data-in>Automatic technical and fundamental analysis</h2>
+        <p class="t body" data-in style="--d:.12s">We live in an Information Age. New providers churn out news at a rapid rate, which can be overwhelming. Automatic technical and fundamental analysis tools remove the process of navigating through data to arrive at an actionable source. Trading Central achieves this through AI-driven ideas that provide simple interpretations of complex financial data.</p>
+      </div>
+      <div class="auto-art" data-in="art" aria-hidden="true">
+        <div class="stage hand">
+          <div class="hand-screen"><img src="assets/img/screen-ideas.webp" alt=""></div>
+          <img class="hand-body" src="assets/img/hand.webp" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2 class="t" data-in>Trading Central FAQ</h2>
+    <div class="faq-list">
+        <div class="faq-item is-open" data-in style="--d:0.00s">
+          <h3><button type="button" aria-expanded="true" aria-controls="faq-0"><span class="t">What is Trading Central?</span><i aria-hidden="true"></i></button></h3>
+          <div class="faq-body" id="faq-0"><div><p class="t body">Trading Central is a leading source of information for financial traders and investors. The company represents an award-winning sophisticated blend of technical and fundamental analytical tools that work 24 hours daily to enable a deeper breadth of market coverage.</p></div></div>
+        </div>
+        <div class="faq-item" data-in style="--d:0.07s">
+          <h3><button type="button" aria-expanded="false" aria-controls="faq-1"><span class="t">How do I create a Trading Central account?</span><i aria-hidden="true"></i></button></h3>
+          <div class="faq-body" id="faq-1"><div><p class="t body is-missing">[ Answer copy is missing on the current page ]</p></div></div>
+        </div>
+        <div class="faq-item" data-in style="--d:0.14s">
+          <h3><button type="button" aria-expanded="false" aria-controls="faq-2"><span class="t">Is Trading Central accurate?</span><i aria-hidden="true"></i></button></h3>
+          <div class="faq-body" id="faq-2"><div><p class="t body is-missing">[ Answer copy is missing on the current page ]</p></div></div>
+        </div>
+        <div class="faq-item" data-in style="--d:0.21s">
+          <h3><button type="button" aria-expanded="false" aria-controls="faq-3"><span class="t">How do you use a Trading Central indicator?</span><i aria-hidden="true"></i></button></h3>
+          <div class="faq-body" id="faq-3"><div><p class="t body is-missing">[ Answer copy is missing on the current page ]</p></div></div>
+        </div>
+        <div class="faq-item" data-in style="--d:0.28s">
+          <h3><button type="button" aria-expanded="false" aria-controls="faq-4"><span class="t">Does Technical Analysis work in trading?</span><i aria-hidden="true"></i></button></h3>
+          <div class="faq-body" id="faq-4"><div><p class="t body is-missing">[ Answer copy is missing on the current page ]</p></div></div>
+        </div>
+    </div>
+  </section>
+
+  <section class="cta" data-in="panel">
+    <div class="cta-text">
+      <h2 class="t" data-in style="--d:.1s">Integrate your FP Markets account to Trading Central and start trading</h2>
+      <p class="t lead" data-in style="--d:.2s">FP Markets integrates Trading Central through its Client Portal. By opening an account and registering as a client with FP Markets, traders can access Trading Central’s professional guidance.</p>
+      <div data-in style="--d:.3s"><a class="btn btn-dark" href="#">START TRADING</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="foot-card" data-in>
+        <div class="foot-col"><h3 class="t">Quick Start</h3><ul><li><a href="#">Open Account</a></li><li><a href="#">Try a Demo</a></li><li><a href="#">Client Portal</a></li><li><a href="#">WebTrader Login</a></li></ul></div>
+        <div class="foot-col"><h3 class="t">Markets</h3><ul><li><a href="#">What are CFDs?</a></li><li><a href="#">What is FX CFD Trading?</a></li><li><a href="#">Forex CFDs</a></li><li><a href="#">Shares CFDs</a></li><li><a href="#">Metals CFDs</a></li><li><a href="#">Commodities CFDs</a></li><li><a href="#">Indices CFDs</a></li><li><a href="#">Crypto CFDs</a></li><li><a href="#">Futures CFDs</a></li><li><a href="#">ETF CFDs</a></li></ul></div>
+        <div class="foot-col"><h3 class="t">Tools &amp; Platforms</h3><ul><li><a href="#">MetaTrader 4 (MT4)</a></li><li><a href="#">MetaTrader 5 (MT5)</a></li><li><a href="#">cTrader</a></li><li><a href="#">WebTrader</a></li></ul></div>
+        <div class="foot-col"><h3 class="t">Trading Info</h3><ul><li><a href="#">Account Types</a></li><li><a href="#">Forex Account Types</a></li><li><a href="#">Pro Account</a></li><li><a href="#">Payments</a></li><li><a href="#">Forex Spreads</a></li><li><a href="#">Forex Swap Rates</a></li><li><a href="#">Leverage</a></li><li><a href="#">cTrader Fees &amp; Charges</a></li><li><a href="#">MT4/5 Fees &amp; Charges</a></li><li><a href="#">Trading Hours</a></li></ul></div>
+        <div class="foot-col"><h3 class="t">About Us</h3><ul><li><a href="#">Why FP Markets?</a></li><li><a href="#">About us</a></li><li><a href="#">FAQs</a></li><li><a href="#">Careers</a></li><li><a href="#">Contact us</a></li></ul></div>
+        <div class="foot-col"><h3 class="t">Regulation</h3><ul><li><a href="#">Legal Documents</a></li><li><a href="#">Regulation</a></li></ul></div>
+  </div>
+  <div class="foot-contacts" data-in>
+    <div class="foot-brand"><img src="assets/icons/logo-dark.svg" width="203" height="40" alt="FP Markets"></div>
+    <div class="foot-lines"><p>Call us: <a href="tel:+35725056926">+357 25 056926</a></p><i></i><p>Email: <a href="mailto:supportdesk@fpmarkets.eu">supportdesk@fpmarkets.eu</a></p></div>
+  </div>
+  <div class="foot-dark"><div class="foot-in">
+    <div class="foot-mid">
+      <div><p class="foot-map t"><a href="#">Sitemap</a><i></i>© FP Markets</p></div>
+      <img src="assets/img/great-place-to-work.webp" width="37" height="64" alt="Great Place To Work. Certified">
+    </div>
+    <div class="legal">
+      <p class="t"><b>Legal Information:</b> The domains www.fpmarkets.eu and www.fpmarkets.com/eu are owned and operated by First Prudential Markets Ltd (registration number HE 372179), a company authorised and regulated by the Cyprus Securities and Exchange Commission (CySEC License number 371/18). First Prudential Markets Ltd registered address is 135 Omonoias, UAD Court, 7th Floor, 3045 Limassol, Cyprus.</p>
+      <p class="t"><b>Risk Warning:</b> CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 72.92% of retail investor accounts lose money when trading CFDs with this provider. You should consider whether you understand how CFDs work and whether you can afford to take the high risk of losing your money. <a href="#">Please read the Risk Disclosure and Warning Notice</a>.</p>
+      <p class="t"><b>Risk Warning:</b> CFDs on Virtual currencies are not suitable for all investors. They are complex, extremely risky and usually highly speculative with values subject to extreme price volatility and hence may result in losing all the invested capital over a short period of time. You should avoid trading such products if you do not have the necessary knowledge in this specific product and/or if you cannot bear the loss of the entire invested amount.</p>
+      <p class="t"><b>Disclaimer:</b> First Prudential Markets Ltd assumes no liability as to the accuracy or completeness of the information provided. This communication must not be reproduced or further distributed without prior permission.</p>
+      <p class="t">¹ Finance Magnates awards 2025<br>² Internal analysis based on company's data collected during the reporting period. Results are representative at the time of analysis and may change as new data becomes available. <br>³ Based on 1 March 2025 – 31 March 2026 data<br>* There might be charges for certain transactions i.e. bank wire charges.<br>** The average order execution time between the trade being received, processed and confirmed as executed by us is on average less than 40 milliseconds. As observed from our bridge provider between 01/01/2020 - 31/12/2021 (except majority of CFDs on Indices).<br>*** Terms and conditions apply.<br>^ Sat &amp; Sun 08:00am to 16:00pm (GMT+3).</p>
+    </div>
+  </div></div>
+</footer>
+
+<!-- Prototype-only control, not part of the design. Hide it with ?clean -->
+<div class="demo" role="group" aria-label="Prototype: hero version"><button type="button" data-set="dark">Dark</button><button type="button" data-set="light">Light</button></div>
+<script src="js/main.js"></script>
+</body>
+</html>
